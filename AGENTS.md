@@ -44,6 +44,8 @@ This repository is documentation-first and organized by two boundaries:
 
 ## CodeRabbit reviews
 
+Obtain explicit authorization for the review scope before sending content
+to CodeRabbit. Network permission alone does not authorize disclosure.
 CodeRabbit requires external network access. Run all `coderabbit review` commands with network escalation (`sandbox_permissions: "require_escalated"`). Request the reusable approval prefix `["coderabbit", "review"]`.
 
 Do not wait for a sandboxed review to time out. If it stalls while connecting, rerun it immediately with network escalation.
